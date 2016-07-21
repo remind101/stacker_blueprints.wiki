@@ -40,4 +40,4 @@ EmpireTokenSecret -> TokenSecret
 DisableStreamingLogs -> Moved to empire minion only
 ```
 
-You can also check out this commit: https://github.com/remind101/stacker_blueprints/pull/22/commits/4df89f21dde4df2f4f5249e9dd43ece99ce62cb5, which upgraded the example empire stack.
+You can also check out this [commit](https://github.com/remind101/stacker_blueprints/pull/22/commits/4df89f21dde4df2f4f5249e9dd43ece99ce62cb5), which upgraded the example empire stack.
